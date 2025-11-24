@@ -26,7 +26,7 @@ Bridge your BRMesh/Fastcon BLE lights to Home Assistant with **complete GUI conf
 
 1. Go to **Settings** → **Add-ons** → **Add-on Store**
 2. Click ⋮ (three dots) → **Repositories**
-3. Add: `https://github.com/tofuweasel/ha-esp-ble-bridge`
+3. Add: `http://github.com/tofuweasel/ha-brmesh-bridge`
 4. Search for "BRMesh Bridge"
 5. Click **Install**
 6. Start the add-on

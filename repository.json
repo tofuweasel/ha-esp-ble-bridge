@@ -1,6 +1,6 @@
 {
   "name": "BRMesh Bridge Pro",
-  "url": "https://github.com/tofuweasel/ha-esp-ble-bridge",
+  "url": "http://github.com/tofuweasel/ha-brmesh-bridge",
   "version": "0.9.0",
   "slug": "brmesh-bridge",
   "description": "Bridge BRMesh/Fastcon BLE lights to Home Assistant with GUI configuration, BLE discovery, effects engine, and phone-free operation",
