@@ -61,6 +61,12 @@ Control Fastcon/BRMesh protocol BLE lights through Home Assistant with advanced 
 
 This add-on uses the [esphome-fastcon](https://github.com/scross01/esphome-fastcon) component by [@scross01](https://github.com/scross01) for ESPHome integration with BRMesh/Fastcon protocol lights.
 
+## License
+
+[MIT](LICENSE). It also covers my work in all earlier versions of this repository.
+
+`esphome/fastcon_light_optimized.cpp` and `.h` are based on [esphome-fastcon](https://github.com/dennispg/esphome-fastcon) by Dennis George and its forks by [@brett-todd](https://github.com/brett-todd) and [@scross01](https://github.com/scross01), also under the MIT license.
+
 ## Support
 
 If you find this add-on useful, please consider starring the repository! ⭐
